@@ -1,69 +1,39 @@
-
-
 body {
+    font-family: Arial, sans-serif;
+  background: 		#f1c27d;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  font-family: 'Segoe UI';
-  background-color: #f3f4f6;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
 }
 
-.app-container {
+.container {
   text-align: center;
+  margin-top: 100px;
+  padding: 20px;
+  background: white;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.322);
 }
 
-h1 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-}
-
-p {
-  font-size: 1.5rem;
-  margin-bottom: 20px;
-}
-
-.button-group {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
+.quote {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 20px 0;
 }
 
 button {
   padding: 10px 20px;
   font-size: 1rem;
-  cursor: pointer;
   border: none;
-  border-radius: 6px;
-  transition: background-color 0.2s;
+   background-color: #4082c9	;
+    color: whitesmoke;   
+  border-radius: 5px;
+  cursor: pointer;
+
 }
 
-button.increment {
-  background-color: rgb(83, 172, 83);
-  color: white;
-}
-
-button.increment:hover {
-  background-color: rgb(2, 192, 2);
-}
-
-button.decrement {
-  background-color: #a72525;
-  color: white;
-}
-
-button.decrement:hover {
-  background-color: red;
-}
-
-button.reset {
-  background-color: grey;
-  color: white;
-}
-
-button.reset:hover {
-  background-color: #4b5563;
+button:hover {
+  background: #003366;
 }
